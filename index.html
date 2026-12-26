@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#05070c" />
+    <title>Two Cosmologies — an interactive diorama</title>
+    <meta
+      name="description"
+      content="An interactive 3D visualisation of two historical cosmologies: the ancient Near Eastern firmament and the azimuthal ice-wall model."
+    />
+    <script type="module" crossorigin src="./assets/index-BI_zIAuo.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CIB2EuGg.css">
+  </head>
+  <body>
+    <script>
+      window.__errors = [];
+      window.addEventListener('error', (e) => window.__errors.push('err: ' + e.message));
+      window.addEventListener('unhandledrejection', (e) => window.__errors.push('rej: ' + e.reason));
+      const ce = console.error.bind(console);
+      console.error = (...a) => { window.__errors.push('con: ' + a.map(String).join(' ').slice(0, 400)); ce(...a); };
+    </script>
+    <div id="root"></div>
+    <div id="boot">
+      <div class="boot-spin"></div>
+      <p>Raising the diorama<small>stone, water, light</small></p>
+    </div>
+  </body>
+</html>
